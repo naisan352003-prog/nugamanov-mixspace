@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nugamanov-mixspace"
+version = "0.1.0"
+description = "Local mid/side, vocal-driven frequency clearance for stereo instrumentals"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+[project.scripts]
+mixspace = "mixspace.cli:main"
+[tool.setuptools.packages.find]
+include = ["mixspace*"]

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.wav
+*.mp3
+*.flac
+*.flp
+*.rpp
+*.zip
+.venv/
+build/
+dist/
+*.egg-info/
